@@ -1,0 +1,6 @@
+project: savantenvs/bitcoin-sv
+target: fuzz_coinbase_doc
+cmds:
+  - cmd: /mayhem/fuzz_coinbase_doc
+    libfuzzer: true
+    timeout: 10

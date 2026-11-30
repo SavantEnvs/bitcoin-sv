@@ -1,0 +1,9 @@
+project: savantenvs/bitcoin-sv
+target: fuzz_p2p_payloads
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_p2p_payloads/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_p2p_payloads
+    libfuzzer: true
+    timeout: 10

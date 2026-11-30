@@ -1,0 +1,9 @@
+project: savantenvs/bitcoin-sv
+target: fuzz_compact_block
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_compact_block/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_compact_block
+    libfuzzer: true
+    timeout: 10

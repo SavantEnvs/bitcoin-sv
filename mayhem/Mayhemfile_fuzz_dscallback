@@ -1,0 +1,9 @@
+project: savantenvs/bitcoin-sv
+target: fuzz_dscallback
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_dscallback/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_dscallback
+    libfuzzer: true
+    timeout: 10

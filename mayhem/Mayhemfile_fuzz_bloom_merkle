@@ -1,0 +1,6 @@
+project: savantenvs/bitcoin-sv
+target: fuzz_bloom_merkle
+cmds:
+  - cmd: /mayhem/fuzz_bloom_merkle
+    libfuzzer: true
+    timeout: 10
